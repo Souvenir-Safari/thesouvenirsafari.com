@@ -1,5 +1,5 @@
 (function () {
-  var ENDPOINT = "https://agii-vapi-bridge-9383.twil.io/web-contact";
+  var ENDPOINT = "https://agii-web-intake-3319.twil.io/web-contact";
 
   function getTurnstileToken(form) {
     var input = form.querySelector('[name="cf-turnstile-response"]');
